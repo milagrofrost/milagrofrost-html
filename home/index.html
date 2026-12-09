@@ -1,8 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-  <title>Welcome to My Page!</title>
+  <title>Matt Frost | Retro Computing, Cloud Engineering &amp; Projects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="description" content="Explore Matt Frost's vintage Apple computers, Raspberry Pi builds, browser games, homelab projects and computer book collection.">
+  <link rel="canonical" href="https://milagrofrost.com/home/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Matt Frost | Retro Computing, Cloud Engineering &amp; Projects">
+  <meta property="og:description" content="Explore Matt Frost's vintage Apple computers, Raspberry Pi builds, browser games, homelab projects and computer book collection.">
+  <meta property="og:url" content="https://milagrofrost.com/home/">
+  <meta property="og:site_name" content="MilagroFrost">
+  <meta property="og:image" content="https://milagrofrost.com/home/img/piforma.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Matt Frost | Retro Computing, Cloud Engineering &amp; Projects">
+  <meta name="twitter:description" content="Explore Matt Frost's vintage Apple computers, Raspberry Pi builds, browser games, homelab projects and computer book collection.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://milagrofrost.com/home/#person",
+      "name": "Matt Frost",
+      "alternateName": "MilagroFrost",
+      "url": "https://milagrofrost.com/home/",
+      "jobTitle": "Cloud Engineer",
+      "sameAs": [
+        "https://github.com/milagrofrost",
+        "https://www.youtube.com/@milagrofrost",
+        "https://archive.org/details/@milagrofrost"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://milagrofrost.com/#website",
+      "url": "https://milagrofrost.com/home/",
+      "name": "MilagroFrost",
+      "publisher": {
+        "@id": "https://milagrofrost.com/home/#person"
+      }
+    }
+  ]
+}
+  </script>
 
   <style>
     body {
@@ -34,7 +76,7 @@
       border: 1px solid #0066cc;
       background-color: rgba(230, 247, 255, 0.8); /* Semi-transparent background color */
       max-width: 800px;
-      min-width: calc(800px - 80px); /* (800px - 2 * 40px) */
+      min-width: 0; /* (800px - 2 * 40px) */
       margin: 0 auto; /* Horizontal centering */
       padding: 0 40px; /* Space on the left and right */
       box-sizing: border-box; /* Include padding in the width */
@@ -116,6 +158,12 @@
     max-width: 100%;
     margin-top: 10px;
   }
+    @media (max-width: 800px) {
+    body { margin: 12px; }
+    .container { padding: 0 12px; }
+    img { max-width: 100%; height: auto; box-sizing: border-box; }
+    li { overflow-wrap: anywhere; }
+  }
   </style>
 </head>
 
@@ -123,7 +171,7 @@
   <div class="container content">
     <h1 id="top">WELCOME TO MY PAGE!!!!</h1>
     <div class="image-container" style="padding: 0px;"> <!-- Added padding here -->
-      <img src="/home/img/computer1.gif" style="padding: 30px;" width="100"><img src="/home/img/me.jpg" alt="9 year old matt" width="200"><img src="/home/img/computer2.gif" style="padding: 30px;" width="100">
+      <img src="/home/img/computer1.gif" alt="" style="padding: 30px;" width="100"><img src="/home/img/me.jpg" alt="9 year old matt" width="200"><img src="/home/img/computer2.gif" alt="" style="padding: 30px;" width="100">
     </div>
     <nav class="menu">
       <div class="menu-label">~*~ Pick a page, any page ~*~</div>
@@ -145,7 +193,7 @@
       My name is Matt Frost, and this is my little corner on the web. <br>
       I love coding, experimenting with new web technologies, and creating cool websites. <br>
       Feel free to explore and check out some of my projects.<br><br>
-      <a href="/myspace/index.html">Hit me up on Myspace!<br><img src="/home/img/myspace.gif"></a>
+      <a href="/myspace/index.html">Hit me up on Myspace!<br><img src="/home/img/myspace.gif" alt="Myspace"></a>
     </p>
     <div class="separator2"></div>
     <h2 id="career">Lift &amp; Shift</h2>
@@ -219,7 +267,7 @@
     No Bill Gates Allowed!!
     <a href="/apple/">
       <div class="image-container"> 
-        <img src="/home/img/apple2.gif" width="200">
+        <img src="/home/img/apple2.gif" alt="Apple computer collection" width="200">
       </div>
       ENTER IF YOU DARE</a>
     <ul>
@@ -228,7 +276,7 @@
     <h2 id="music">My Music</h2>
     <a href="https://soundcloud.com/dreams-are-for-sleep/sets">
     <div class="image-container"> 
-      <img src="/home/img/dreams.jpg"width="200">
+      <img src="/home/img/dreams.jpg" alt="Dreams Are For Sleep"width="200">
     </div>
     Dreams Are For Sleep</a>
     <br>
@@ -242,11 +290,11 @@
 
 
   <div class="footer">
-    <img src="/home/img/barfire.gif"/></a> 
+    <img src="/home/img/barfire.gif" alt=""/></a> 
     <hr>
     <p>HTML code co-created by ChatGPT</p>
     <p></p>
-    <img src="/home/img/counter.gif"/></a>                
+    <img src="/home/img/counter.gif" alt=""/></a>                
   </div>
 </body>
 
